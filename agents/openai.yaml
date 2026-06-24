@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Strategy Report Builder"
+  short_description: "Build polished brand strategy proposal reports"
+  default_prompt: "Use $brand-strategy-report-builder to turn this project brief into a polished brand strategy report."
